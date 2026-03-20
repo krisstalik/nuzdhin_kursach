@@ -1,0 +1,3 @@
+pip install psycopg2-binary
+pip install -r requirements.txt
+Remove-Item .env; New-Item -ItemType File -Name .env -Value "DATABASE_HOST=localhostnDATABASE_NAME=nuzdin_dbnDATABASE_USER=postgresnDATABASE_PASSWORD=rootnDATABASE_PORT=5432nSECRET_KEY=dev-secret-keynFLASK_DEBUG=True"
